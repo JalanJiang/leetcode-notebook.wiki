@@ -30,3 +30,9 @@ emoji(scope): message
 ### message
 
 提交信息的具体内容，如提交某题解直接标注题号即可。也可自由发挥，清晰明了就行~
+
+## 项目更新
+
+更新时直接推送到 master 分支即可，git page 将根据分支下的 `./docs` 文件夹内容进行显示。
+
+`./docs` 内部 README.md 文件已与根目录 README.md 文件建立软链，修改 README.md 文档时直接修改根目录下的 README.md 即可。
